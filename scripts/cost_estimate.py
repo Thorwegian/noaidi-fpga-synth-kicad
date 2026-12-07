@@ -9,8 +9,8 @@
     scripts/cost_estimate.py [--quantity <boards>] --board-price <USD>
                              --shipping "<method>=<USD>" [--shipping ...] <board>
 
-Prints the estimate as Markdown, each figure with its source, for a comment
-on an issue. Every board of the order is assembled.
+Prints the estimate as Markdown, each figure with its source, for the chat.
+Every board of the order is assembled.
 
 Two prices come from JLCPCB's quote page (https://cart.jlcpcb.com/quote),
 which gives them without a sign-in for values typed in, and only in a

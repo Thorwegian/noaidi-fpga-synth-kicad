@@ -1,6 +1,7 @@
 # Rules
 
 - Git policies:
+  - The source code is open. Business decisions, such as ordering prototypes, are not: they *never* go on GitHub.
   - Agents have GitHub accounts. `gh` access tokens and SSH keys are set up in their home directories.
   - Agents read GitHub through GraphQL queries in preference to REST calls.
   - On the issues and pull requests they are working on, agents watch for new comments and notifications and *always* liveblog their progress in the comments.
@@ -144,7 +145,7 @@
 
 - The ordered commit is tagged with the revision and the date on the day of the order.
 
-- What an order costs is estimated with `scripts/cost_estimate.py`, not by hand. The estimate is posted on its issue as one comment, and is made anew when the layer count, the board's size, the quantity or a placed part changes.
+- What an order costs is estimated with `scripts/cost_estimate.py`, not by hand. The estimate goes to the chat, and is made anew when the layer count, the board's size, the quantity or a placed part changes.
 
 ## Code and documents
 
