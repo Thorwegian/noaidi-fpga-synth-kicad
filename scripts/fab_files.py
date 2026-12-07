@@ -3,7 +3,7 @@
 #   Copyright © 2026 Thor H. Linløkken <thj@thj.no>
 #   License: CERN-OHL-S v2
 #
-"""fab_files.py -- the files JLCPCB's order page takes, from the board.
+"""fab_files.py -- the files JLCPCB takes, from the board.
 
     scripts/fab_files.py [--out <folder>] <board>
 
@@ -45,7 +45,7 @@ footprint's.
 
 The packages are kept in docs/thirdparty/jlcpcb-library/, one file for each
 LCSC number, as the API gave them. A package that is there is not fetched:
-the API refuses a host that has asked some tens of times, and the order
+the API refuses a host that has asked some tens of times, and the fab
 files must not wait for it. A new part's package is fetched on the first
 run and committed with the part; to take a package anew, delete its file.
 

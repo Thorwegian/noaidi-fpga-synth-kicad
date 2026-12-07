@@ -35,7 +35,7 @@ The top and the underside of one board (Thor's photos, 2026-11-14).
   <https://vcc-gnd.taobao.com/>. By the designer's README its own boards
   are version 1.4, the one the schematic here describes. The AliExpress
   store asks for a login before it shows its items: whether it lists the
-  N16R8 board, and at what price, has not been read.
+  N16R8 board has not been read.
 
 ## The design
 

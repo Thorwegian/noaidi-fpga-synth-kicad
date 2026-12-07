@@ -127,8 +127,8 @@ def led_chain(data, supply, gnd, pixels):
     pixel_input += series[2]
 
     for number in range(1, pixels + 1):
-        # Soldered by hand: JLCPCB reviews an order that places an addressable
-        # LED after it is paid, and names the fee only then.
+        # Soldered by hand: JLCPCB holds a board that places an addressable
+        # LED for a review of its own.
         led = hand_soldered_part(Part(PROJECT, "LED_SKC6812RGBW", tag=f"led_{number}",
                                       footprint=f"{PROJECT}:LED_SKC6812RGBW_5.0x4.85mm"))
         decoupling = capacitor(value="100n", tag=f"decoupling_{number}")
