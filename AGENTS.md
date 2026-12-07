@@ -144,7 +144,7 @@
 
 - The ordered commit is tagged with the revision and the date on the day of the order.
 
-- What an order costs is estimated with `scripts/cost_estimate.py`, not by hand. The estimate is posted on its issue as one comment, and is made anew when the layer count, the board's size, the quantity or a placed part changes.
+- What an order costs is estimated with `scripts/cost_estimate.py`, not by hand. The estimate goes to the chat, and is made anew when the layer count, the board's size, the quantity or a placed part changes.
 
 ## Code and documents
 
