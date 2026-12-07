@@ -48,7 +48,7 @@
 
 - Faults are reported worst effect first.
 
-- A figure is measured, taken from a named document (file, section or table, page), or labelled as a bound or a guess. Catalogue stock and the fab's limits are fetched the day they are quoted.
+- A figure is measured, taken from a named document (file, section or table, page), or labelled as a bound or a guess. Catalogue stock and prices, and the fab's limits, are fetched the day they are quoted.
 
 - Sources are not equal, and a claim says which kind it rests on:
   - A part's data sheet is the authority on its limits and ratings. Its test circuit is not an application circuit.
@@ -124,7 +124,9 @@
 
 - A part is in JLCPCB's library or it is hand-soldered. Missing and surface-mount, it is redesigned out; missing and through-hole, it is soldered by hand.
 
-- Basic before extended: an extended part is used only when no basic part does the job.
+- Basic before extended: the $3.07 of a unique extended part is paid only when no basic part does the job.
+
+- Through-hole placement moves the order to Standard assembly, whose fixed fees rule it out for a one-off board.
 
 - A part is named with its LCSC number and its library class.
 
@@ -134,11 +136,13 @@
 
 - Rotations come from JLCPCB's package, *never* from a table.
 
-- Agents *never* upload files to a fab or a distributor. They prepare the files with `scripts/fab_files.py`; Thor uploads them.
+- Agents *never* order anything, and never upload files to a fab or a distributor. They prepare the files with `scripts/fab_files.py`; Thor uploads them and orders.
 
-- An answer to "ready for the fab" names each check and what it does not cover.
+- An answer to "ready to order" names each check and what it does not cover.
 
-- The commit a revision of the board is fabricated from is tagged with the revision.
+- The order is placed with "Confirm Parts Placement", and the placement is approved before assembly.
+
+- The ordered commit is tagged with the revision on the day of the order.
 
 ## Code and documents
 

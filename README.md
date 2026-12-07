@@ -170,9 +170,9 @@ the licence. Scripts go in `scripts/`, documents in `docs/`.
   a layout by: the whole board, its quarters, tiles small enough for an
   agent to see every track, each layer with its fill, and the fills
   laid over each other.
-- `scripts/fab_files.py`: writes what JLCPCB takes into `build/fab/`:
-  the Gerber and drill files as one archive, the list of the parts
-  JLCPCB places, and the list of where each of them sits.
+- `scripts/fab_files.py`: writes what JLCPCB's order page takes into
+  `build/fab/`: the Gerber and drill files as one archive, the list of
+  the parts JLCPCB places, and the list of where each of them sits.
 - `scripts/netlist_import.py`: what KiCad's File > Import > Netlist
   would list for the netlist `circuit/board.py` writes and the board, in
   the dialog's own wording and without running KiCad, so that a mistake
