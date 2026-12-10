@@ -138,6 +138,8 @@
 
 - Agents *never* order anything, and never upload files to a fab or a distributor. They prepare the files with `scripts/fab_files.py`; Thor uploads them and orders.
 
+- A board is *never* sent for manufacture unless it works.
+
 - An answer to "ready to order" names each check and what it does not cover.
 
 - The order is placed with "Confirm Parts Placement", and the placement is approved before assembly.
