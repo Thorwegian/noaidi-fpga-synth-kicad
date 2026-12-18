@@ -1,6 +1,6 @@
 # Noaidi FPGA Synth: the board
 
-![A 3D render of the board in a clear acrylic enclosure on a dark surface, lit from inside in magenta, amber and cyan](docs/images/enclosure-left-bottom-low.jpg)
+![The fabricated board on a bench in dim light, switched on: a case-light LED lit green beside the DIN MIDI sockets with a MIDI cable in, the ESP32-S3 module and the Tang Nano 20K with their own LEDs on, the DAC module and the RCA socket](docs/images/board-on-the-bench.jpg)
 
 The KiCad project for the Noaidi synthesizer's circuit board, in
 progress. The gateware and firmware that run on it live in
@@ -44,12 +44,19 @@ in text, below.
 
 ## Built
 
-![The fabricated board on a bench in dim light, switched on: a case-light LED lit green beside the DIN MIDI sockets with a MIDI cable in, the ESP32-S3 module and the Tang Nano 20K with their own LEDs on, the DAC module and the RCA socket](docs/images/board-on-the-bench.jpg)
-
-The board is fabricated and runs, with the three modules on their
-headers. The LEDs of the case light answer the notes that are played:
-
 ![A close-up of the two DIN MIDI sockets with a MIDI cable in one of them, and two lit LEDs of the case light: one behind the plug, one at the board's corner](docs/images/case-light-at-the-midi-sockets.jpg)
+
+The board is fabricated and runs: the photograph at the top of the page
+shows one on the bench with the three modules on their headers. The
+LEDs of the case light answer the notes that are played.
+
+## The enclosure
+
+![A 3D render of the board in a clear acrylic enclosure on a dark surface, lit from inside in magenta, amber and cyan](docs/images/enclosure-left-bottom-low.jpg)
+
+The board is going into a clear acrylic enclosure, lit from inside by
+the case light. The picture is a 3D render, and its enclosure is the
+picture's own: it decides nothing about the one that will be built.
 
 ## Layout
 
@@ -159,7 +166,7 @@ the licence. Scripts go in `scripts/`, documents in `docs/`.
   `kicad-cli` and Blender; `scripts/enclosure_scene.py` builds the scene
   around the board's 3D model, with an opening in the wall for each part
   at an edge, lists the shots and says how the light is modelled. The
-  picture at the top of this page is its shot `left-bottom-low`. The
+  picture under The enclosure, above, is its shot `left-bottom-low`. The
   enclosure is the picture's and decides nothing about the one that will
   be built.
 - `circuit/`: the circuit described in Python with SKiDL, one file
