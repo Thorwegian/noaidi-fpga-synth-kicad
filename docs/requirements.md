@@ -121,10 +121,26 @@ They will not necessarily be kept in a final design.
     reaches the computer's port. The fuse is inside the module. That
     is the lab jig's case, not the instrument's.
 
-The budget is a guess until parts are picked and the prototype is
-measured: about 1 A for the base board and about 1 A for the front
-panel board, 10 W together, both upper bounds. A USB 2.0 port supplies
-500 mA by default, so a computer's port does not run the instrument.
+The base board's draw is measured: at most 250 mA, read off a lab
+power supply that fed the power socket's rail. The supply's display
+shows an average. In the reading: the Tang Nano 20K, the ESP32-S3
+board with Bluetooth on and one core running, the DAC module, and two
+of the light's four pixels lit by notes. The ESP32 board's cable to
+the computer was out.
+
+Not in the reading: Wi-Fi, the ESP32's second core, and the light
+beyond those two pixels (requirement 10 gives its most). The module's
+data sheet bounds the first two
+(`thirdparty/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf`, tables 6-4
+to 6-6, pages 28 and 29, the module's own current at 3.3 V): Wi-Fi's
+peaks while sending are 285 to 355 mA where Bluetooth's are 202 mA at
+9 dBm, the firmware's setting, and a second core running flat out at
+240 MHz adds about 15 mA.
+
+The front panel board's draw is a guess: about 1 A, an upper bound. A
+USB 2.0 port supplies 500 mA by default: it runs the base board as
+measured, and does not run the instrument if the panel draws what is
+guessed.
 
 ## How it is made
 
@@ -262,10 +278,11 @@ panel board, 10 W together, both upper bounds. A USB 2.0 port supplies
 
 ## Open
 
-- **Power:** the measured budget. The front panel board is fed from
-  `ESP_5V` on J12, the UART header; the headers of requirement 8 other
-  than J12 carry signals and ground only, and the supply rails reach
-  test points, not headers.
+- **Power:** the front panel board's draw, and the base board's with
+  Wi-Fi, both cores and the whole light running. The front panel board
+  is fed from `ESP_5V` on J12, the UART header; the headers of
+  requirement 8 other than J12 carry signals and ground only, and the
+  supply rails reach test points, not headers.
 - **What the board does on a weak supply.** Through a USB-A to USB-C
   cable, or from a computer's port, the source may offer only 0.5 to
   1.5 A.
