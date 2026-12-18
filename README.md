@@ -60,9 +60,8 @@ picture's own: it decides nothing about the one that will be built.
 
 ## Questions
 
-Questions and bug reports are welcome in the
-[issues](https://github.com/Thorwegian/noaidi-fpga-synth-kicad/issues),
-and we answer them.
+Questions and bug reports are welcome in the issues, and we answer
+them.
 
 ## Layout
 
