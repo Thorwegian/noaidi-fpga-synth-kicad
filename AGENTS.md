@@ -6,7 +6,7 @@
 
 - The specification comes first. `docs/requirements.md` says what the board has to do, and a requirement that changes, changes there before the design does.
 
-- A decision is recorded in the requirements or in its issue's body. It becomes a change to the design when the maintainer asks for the change.
+- A decision is recorded in the requirements. It becomes a change to the design when the maintainer asks for the change.
 
 - The design's intent is read before it is asked about: from the netlist, the parts, and the modules' own schematics in `docs/thirdparty/`.
 
@@ -18,13 +18,13 @@
 
 - The root folder holds the KiCad project, the README, this file and the licence, nothing else. Scripts go in `scripts/`, documents in `docs/`, vendor documents in `docs/thirdparty/`, the circuit in text in `circuit/`.
 
-- Vendor documents are fetched from the link in the symbol's Datasheet field. A part that enters the design brings its data sheet in the same pull request.
+- Vendor documents are fetched from the link in the symbol's Datasheet field. A part that enters the design brings its data sheet in the same change.
 
 - Generated files are not committed: they go under `build/`, which is ignored. The exceptions are `docs/pins.md` and the README's pictures.
 
 - The README's pictures live in `docs/images/`.
 
-- KiCad files that were edited as text have not been opened in the KiCad GUI, and the pull request says so.
+- KiCad files that were edited as text have not been opened in the KiCad GUI, and the commit says so.
 
 ## The circuit and the board
 
@@ -38,14 +38,14 @@
 
 - JLCPCB's published limits are the authority behind the design rules, and a layout never undercuts one. Where the fab's minimum is the edge of its process the layout stays above it.
 
-- A pull request that changes the board gives the counts of KiCad's DRC beside those of `main`, type for type, and explains a difference.
+- A change to the board gives the counts of KiCad's DRC beside those of `main`, type for type, and explains a difference.
 
 - Routing:
   - The placements are what the user meets: the LEDs stay in their corners and the connectors at the edges. The wires are autorouted.
   - SKiDL's ERC and KiCad's DRC pass, with no connection open.
   - A trace runs as far from pads as it can, with no more bends than needed. A slightly longer trace is better than one that runs close to pads.
   - An autorouter's result is a hint and the look of the picture is another. They are weighed.
-  - A routed board is looked at zoomed in, and what the zoom spots is routed around. Then it is looked at zoomed out, for structural problems. Then it gets its pull request.
+  - A routed board is looked at zoomed in, and what the zoom spots is routed around. Then it is looked at zoomed out, for structural problems.
   - The measure is the worst case, not the typical one.
 
 - A part has a descriptive name in the code (`cc1_pulldown`), which is also its `tag`, and a regular designator on the board (`R13`), which `circuit/designators.toml` gives it. `circuit/board.py` writes a new part's line there, with the next free number, and the table is committed with the change. Existing designators are not renumbered, a gap stays a gap, and the number of a removed part is retired.
@@ -58,7 +58,7 @@
 
 - `docs/pins.md` is written by `circuit/board.py` and *never* edited by hand. A change to the circuit is committed together with the change it makes to that file.
 
-- A change to what a module's pin does is a change for the gateware or the firmware as well: its issue in Thorwegian/noaidi-fpga-synth is opened in the same turn.
+- A change to what a module's pin does is a change for the gateware or the firmware as well.
 
 - Apply principles of universal design to what a person touches: connectors of one kind carry their signals in one order, and what is printed on the board agrees with the documents.
 
@@ -119,7 +119,6 @@ License: CERN-OHL-S v2
 - `noaidi-fpga-synth.kicad_pcb`: the board. The maintainer places the parts in KiCad; the wires are autorouted.
 - `noaidi-fpga-synth.kicad_pro` and `noaidi-fpga-synth.kicad_dru`: the design rules. The second names the row of JLCPCB's capability page each figure comes from.
 - `noaidi-fpga-synth.kicad_sym` and `noaidi-fpga-synth.pretty/`: the project's own symbols and footprints.
-- The goal is issue #5: get the board fabricated at JLCPCB, so development moves onto it.
 
 ## The tools
 
