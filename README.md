@@ -1,6 +1,6 @@
 # Noaidi FPGA Synth: the board
 
-![The fabricated board on a bench in dim light, switched on: a case-light LED lit green beside the DIN MIDI sockets with a MIDI cable in, the ESP32-S3 module and the Tang Nano 20K with their own LEDs on, the DAC module and the RCA socket](docs/images/board-on-the-bench.jpg)
+![The board on a bench in dim light, switched on: a case-light LED lit green beside the DIN MIDI sockets with a MIDI cable in, the ESP32-S3 module and the Tang Nano 20K with their own LEDs on, the DAC module and the RCA socket](docs/images/board-on-the-bench.jpg)
 
 The KiCad project for the Noaidi synthesizer's circuit board, in
 progress. The gateware and firmware that run on it live in
@@ -46,7 +46,7 @@ in text, below.
 
 ![A close-up of the two DIN MIDI sockets with a MIDI cable in one of them, and two lit LEDs of the case light: one behind the plug, one at the board's corner](docs/images/case-light-at-the-midi-sockets.jpg)
 
-The board is fabricated and runs: the photograph at the top of the page
+The board is built and runs: the photograph at the top of the page
 shows one on the bench with the three modules on their headers. The
 LEDs of the case light answer the notes that are played.
 
