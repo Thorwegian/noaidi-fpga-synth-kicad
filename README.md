@@ -1,6 +1,6 @@
 # Noaidi FPGA Synth: the board
 
-![The board on a workbench, switched on and waiting for you: the keyboard's cable is in, and a small light answers each note you play](docs/images/board-on-the-bench.jpg)
+![The board on a workbench, switched on and waiting for you with a hug of sound: the keyboard's cable is in, and a small light answers each note you play](docs/images/board-on-the-bench.jpg)
 
 The KiCad project for the Noaidi synthesizer's circuit board, in
 progress. The gateware and firmware that run on it live in
