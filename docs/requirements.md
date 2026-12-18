@@ -121,6 +121,11 @@ They will not necessarily be kept in a final design.
     reaches the computer's port. The fuse is inside the module. That
     is the lab jig's case, not the instrument's.
 
+Ideally the whole instrument, the base board and the front panel
+board together, stays under 500 mA, which is what a USB 2.0 port
+supplies by default, so that a laptop's port can power it. It is an
+aim, not a limit.
+
 The base board's draw is measured: at most 250 mA, read off a lab
 power supply that fed the power socket's rail. The supply's display
 shows an average. In the reading: the Tang Nano 20K, the ESP32-S3
@@ -137,10 +142,8 @@ peaks while sending are 285 to 355 mA where Bluetooth's are 202 mA at
 9 dBm, the firmware's setting, and a second core running flat out at
 240 MHz adds about 15 mA.
 
-The front panel board's draw is a guess: about 1 A, an upper bound. A
-USB 2.0 port supplies 500 mA by default: it runs the base board as
-measured, and does not run the instrument if the panel draws what is
-guessed.
+The front panel board's draw is not known. The aim leaves it what the
+base board does not use: about 250 mA by the reading.
 
 ## How it is made
 
