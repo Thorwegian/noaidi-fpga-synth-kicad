@@ -3,7 +3,7 @@
 Copyright © 2026 Thor H. Linløkken <thj@thj.no>
 License: CERN-OHL-S v2
 
-What the board in this repository has to do, as agreed with Thor in
+What the board in this repository has to do, as agreed in
 November 2026. The circuit and the layout are checked against this
 file; a requirement that changes, changes here first.
 

@@ -120,7 +120,7 @@ class Shot:
     elevation_degrees: float
 
 
-# The pictures that are rendered: the render list, which is Thor's choice of
+# The pictures that are rendered: the render list, which is the maintainer's choice of
 # views. A shot is named for the edges of the board the camera stands beyond
 # and for its height. The wide lens stands near and gives a strong perspective.
 SHOTS = {

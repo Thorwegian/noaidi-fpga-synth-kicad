@@ -13,7 +13,7 @@
   - An issue states a problem, not a symptom. A problem found while working on another issue gets its own issue at once.
   - An issue's title says in plain words what is wrong and who notices.
   - An issue's body is trimmed of what belongs to its sub-issues: the child's problem is the child's.
-  - An undecided item is the agent's to settle or Thor's to answer. A technical item is the agent's: the investigation settles it, and the list holds only what his answer alone can settle.
+  - An undecided item is the agent's to settle or the maintainer's to answer. A technical item is the agent's: the investigation settles it, and the list holds only what the maintainer's answer alone can settle.
   - A PR's relation to its issue is `Fixes #n` in the PR body.
   - Pull requests are drafts against `main`, opened as soon as the change exists; what was run and what it gave lands on them as comments.
   - A pull request's base is *never* another pull request's branch.
@@ -30,7 +30,7 @@
 
 - Every session's work, a one-line docs PR included, happens in its own worktree, *never* in a shared one. The checkouts rest on `main` and are only ever pulled.
 
-- Thor's edits arrive on `main`: pull before reading the design.
+- The maintainer's edits arrive on `main`: pull before reading the design.
 
 - 3D renders are made on the Mac. Every job on the Mac is started with `nice -n 20`. Before a render on its GPU the agent reads the Mac's memory (`vm_stat`), and starts none while another program holds several GB.
 
@@ -38,11 +38,11 @@
 
 - The specification comes first. `docs/requirements.md` says what the board has to do, and a requirement that changes, changes there before the design does.
 
-- A decision is recorded in the requirements or in its issue's body. It becomes a change to the design when Thor asks for the change.
+- A decision is recorded in the requirements or in its issue's body. It becomes a change to the design when the maintainer asks for the change.
 
 - The design's intent is read before it is asked about: from the netlist, the parts, and the modules' own schematics in `docs/thirdparty/`.
 
-- A finding that Thor questions is discussed in the chat first. Documents and issues are rewritten once the answer is agreed.
+- A finding that the maintainer questions is discussed in the chat first. Documents and issues are rewritten once the answer is agreed.
 
 - A finding states where it is (file, sheet, designator, pin), the evidence taken from the files that day, the arithmetic in full, and whether it has any electrical effect. A value that is within its specification is called acceptable in the first sentence.
 
@@ -80,7 +80,7 @@
 
 - The KiCad project has no schematic, and the board is never updated from one in the KiCad GUI.
 
-- Thor changes the board. Agents change the circuit and the libraries, *never* the board file: a change reaches the board through his netlist import.
+- The maintainer changes the board. Agents change the circuit and the libraries, *never* the board file: a change reaches the board through the maintainer's netlist import.
 
 - The KiCad project file is the authority on the design rules. Scripts read them off the board and carry no copy of their own: a clearance, a width, a via size or an annular ring written into a script is a defect.
 
@@ -136,7 +136,7 @@
 
 - Rotations come from JLCPCB's package, *never* from a table.
 
-- Agents *never* order anything, and never upload files to a fab or a distributor. They prepare the files with `scripts/fab_files.py`; Thor uploads them and orders.
+- Agents *never* order anything, and never upload files to a fab or a distributor. They prepare the files with `scripts/fab_files.py`; the maintainer uploads them and orders.
 
 - An answer to "ready to order" names each check and what it does not cover.
 
@@ -186,7 +186,7 @@ License: CERN-OHL-S v2
 - `docs/pins.md`: which pin of which module carries what, the connectors, the test points, each part's name in the code.
 - `docs/yd_esp32_s3.md`: the ESP32-S3 boards in hand, which stand in for Espressif's ESP32-S3-DevKitC-1.
 - `docs/thirdparty/`: the vendors' drawings, schematics and data sheets.
-- `noaidi-fpga-synth.kicad_pcb`: the board. Thor places the parts in KiCad; the wires are autorouted.
+- `noaidi-fpga-synth.kicad_pcb`: the board. The maintainer places the parts in KiCad; the wires are autorouted.
 - `noaidi-fpga-synth.kicad_pro` and `noaidi-fpga-synth.kicad_dru`: the design rules. The second names the row of JLCPCB's capability page each figure comes from.
 - `noaidi-fpga-synth.kicad_sym` and `noaidi-fpga-synth.pretty/`: the project's own symbols and footprints.
 - The goal is issue #5: get the board fabricated at JLCPCB, so development moves onto it.
@@ -201,8 +201,8 @@ License: CERN-OHL-S v2
 ## Two machines
 
 - The cloud box (thj.no): this repository, where the agent lives. No KiCad GUI, no board.
-- The Mac (`ssh -p 23456 hermes@home.thj.no`): an M2 Pro with a GPU, and the machine Thor works at.
+- The Mac (`ssh -p 23456 hermes@home.thj.no`): an M2 Pro with a GPU, and the machine the maintainer works at.
   - The agent's account there has no administrator rights. Its home is `/Volumes/Media/Hermes`, with a clone of this repository in `~/noaidi-fpga-synth-kicad`.
-  - `kicad-cli` and `blender` come from Homebrew, which is Thor's to run.
+  - `kicad-cli` and `blender` come from Homebrew, which is the maintainer's to run.
   - The render scripts render on the machine they are started on, so a render is started in the Mac's clone over SSH and the picture fetched from its `build/` (#114).
 - Worktrees live under `~/wt` on the cloud box: `git worktree add ~/wt/wt-<issue> -b <branch> main`. A worktree holds its own `build/`.

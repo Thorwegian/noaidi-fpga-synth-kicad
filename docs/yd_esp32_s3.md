@@ -16,7 +16,7 @@ measured here.
 
 <img src="esp32s3_hw678_top.jpg" alt="The top of an HW-678 board: the ESP32-S3 module, two USB-C sockets, and the GPIO numbers printed along both pin rows" width="45%"> <img src="esp32s3_hw678_bottom.jpg" alt="The underside of the same board: the silkscreen HW678 V0.0.0, the USB-OTG solder pads, and the sockets' names COM and USB" width="45%">
 
-The top and the underside of one board (Thor's photos, 2026-11-14).
+The top and the underside of one board (photos of 2026-11-14).
 
 ## Where it is bought
 
@@ -71,7 +71,7 @@ measurement of these boards.
 |---|---|---|
 | Silkscreen (underside) | `HW678 V0.0.0` | `ESP32-S3-DevKitC-1 V1.x` |
 | USB-to-UART bridge | WCH CH343, USB `1a86:55d3`, product string "USB Single Serial" | Silicon Labs CP2102N, `10c4:ea60` |
-| Distance between the two pin rows | very close to 25 mm, measured by hand by Thor on 2026-11-27: 25.4 mm on the pins' 2.54 mm grid, and 25.40 mm in the designer's drawing | 22.86 mm |
+| Distance between the two pin rows | very close to 25 mm, measured by hand on 2026-11-27: 25.4 mm on the pins' 2.54 mm grid, and 25.40 mm in the designer's drawing | 22.86 mm |
 | Size | 57.15 mm × 27.94 mm; 63.39 mm long with the module's antenna, which reaches past the board's end; 53.34 mm from the first pin of a row to the last (the designer's drawing). The seller's manual (page 30) has 57 mm × 28 mm and 63.3 mm, and the module 18 mm wide | |
 | Native USB port | enumerates as Espressif's "USB JTAG/serial debug unit", `303a:1001`, with the `USB-OTG` solder pads open (seen 2026-11-19 on the board with MAC `44:bd:8d:6a:bc:34`, one cable, in the socket marked `USB`) | works as shipped, no jumper |
 | Factory program | an Arduino sketch (arduino-lib-builder, ESP-IDF v4.4.4, built 2023-04-20); its bootloader fails its own SHA-256 check and boots anyway | Espressif's |
@@ -122,7 +122,7 @@ the internal pull.
 
 ## Header pins
 
-Read from `esp32s3_hw678_top.jpg`, Thor's photo of the top of one board
+Read from `esp32s3_hw678_top.jpg`, a photo of the top of one board
 (2026-11-14), against the official board's header table
 (`thirdparty/esp-dev-kits-en-master-esp32s3.pdf`, Header Block).
 
