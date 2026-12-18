@@ -42,6 +42,15 @@ surface-mount.
 The board is made from the circuit in text by script: see The circuit
 in text, below.
 
+## Built
+
+![The fabricated board on a bench in dim light, switched on: a case-light LED lit green beside the DIN MIDI sockets with a MIDI cable in, the ESP32-S3 module and the Tang Nano 20K with their own LEDs on, the DAC module and the RCA socket](docs/images/board-on-the-bench.jpg)
+
+The board is fabricated and runs, with the three modules on their
+headers. The LEDs of the case light answer the notes that are played:
+
+![A close-up of the two DIN MIDI sockets with a MIDI cable in one of them, and two lit LEDs of the case light: one behind the plug, one at the board's corner](docs/images/case-light-at-the-midi-sockets.jpg)
+
 ## Layout
 
 ![A 3D render of the board from above at an angle](docs/images/pcb-iso.jpg)
