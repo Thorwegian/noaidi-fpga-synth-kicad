@@ -58,6 +58,12 @@ The board is going into a clear acrylic enclosure, lit from inside by
 the case light. The picture is a 3D render, and its enclosure is the
 picture's own: it decides nothing about the one that will be built.
 
+## Questions
+
+Questions and bug reports are welcome in the
+[issues](https://github.com/Thorwegian/noaidi-fpga-synth-kicad/issues),
+and we answer them.
+
 ## Layout
 
 ![A 3D render of the board from above at an angle](docs/images/pcb-iso.jpg)
