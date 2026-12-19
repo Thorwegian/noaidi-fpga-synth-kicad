@@ -111,7 +111,7 @@ License: CERN-OHL-S v2
 
 ## The board
 
-- `README.md`: what is on it, the files, the build tools.
+- `README.md`: what the board is, and where each document is.
 - `docs/requirements.md`: what the board has to do, and the reference the design is checked against.
 - `docs/pins.md`: which pin of which module carries what, the connectors, the test points, each part's name in the code.
 - `docs/yd_esp32_s3.md`: the ESP32-S3 boards in hand, which stand in for Espressif's ESP32-S3-DevKitC-1.
@@ -122,7 +122,7 @@ License: CERN-OHL-S v2
 
 ## The tools
 
-- `README.md` lists the scripts and the build tools. Each script says in its heading what it does and needs.
+- `docs/files.md` lists the scripts and `docs/dependencies.md` the build tools. Each script says in its heading what it does and needs.
 - `scripts/netlist_import.py` holds the circuit in text against the board, without running KiCad. It links footprints by tstamps unless given `--by-designator`.
 - The scripts that read the board file run under the system's Python (`/usr/bin/python3`), which has KiCad's `pcbnew` module. The other Python tools live in the main checkout's `.venv/`, which serves every worktree.
 - Everything generated lands under `build/`.
