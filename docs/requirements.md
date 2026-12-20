@@ -75,6 +75,31 @@ with an ARM processor to drive the user interface.
     white. A divider on GPIO2 tells the firmware whether that rail is
     in, and the data pin is driven only while it is: the buffer is dead
     with the rail, and a live pin would feed it through its input.
+11. **An audio bus between the two modules:** the sound engine's mix
+    and its effects sends go to the ESP32, and an effects return comes
+    back. It is a TDM bus in I2S timing with five nets at 3.3 V, and
+    the FPGA makes both clocks:
+    - `TDM_BCK`, the bit clock, 12.288 MHz: FPGA pin 31 (the Tang
+      Nano's header pin 14) to GPIO38 (the ESP32 board's header pin 35).
+    - `TDM_WS`, the word select, 96 kHz: FPGA pin 30 (header pin 13) to
+      GPIO39 (header pin 36).
+    - `TDM_APU_D0`, data from the FPGA: FPGA pin 77 (header pin 5) to
+      GPIO40 (header pin 37).
+    - `TDM_APU_D1`, data from the FPGA: FPGA pin 74 (header pin 2) to
+      GPIO41 (header pin 38).
+    - `TDM_ESP_D0`, data from the ESP32: GPIO42 (header pin 39) to FPGA
+      pin 73 (header pin 1).
+
+    The five FPGA pins are on the header row that faces the ESP32, and
+    the Tang Nano connects each of them to that header alone or to its
+    LCD connector, which this board never uses
+    (`thirdparty/Tang_Nano_20K_3923_Schematics.pdf`). GPIO39 to GPIO42
+    are the pads of the ESP32's JTAG port, which the board gives up.
+
+    Revision 1 of the board (the tag `rev1`) has no tracks for these
+    nets. On the board in the lab they are five enamel wires on the
+    back, soldered from pad to pad as listed. The circuit in text and
+    the board file do not carry the nets.
 
 The S/PDIF outputs are there because they are very useful in the lab.
 They will not necessarily be kept in a final design.
