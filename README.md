@@ -60,8 +60,8 @@ picture's own: it decides nothing about the one that will be built.
 
 ## Questions
 
-Questions and bug reports are welcome in the issues, and we answer
-them.
+Questions and bug reports are welcome in the issues, or by email to
+[noaidi@thj.no](mailto:noaidi@thj.no), and we answer them.
 
 ## Layout
 
