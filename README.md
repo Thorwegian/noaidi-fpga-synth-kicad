@@ -17,8 +17,8 @@ around them, numbered as in the picture:
 1. **Two DIN MIDI inputs** (J1, J2) through H11L1 optocouplers (U3, U4),
    the six-legged part below each socket: one for the keyboard, one for
    the dev host.
-2. **ESP32-S3-DevKitC** (U1) on headers: MIDI, voices, presets and the
-   console. The picture shows Espressif's board; the boards in hand are
+2. **ESP32-S3-DevKitC** (U1) on headers: MIDI, voices, presets, effects
+   and the console. The picture shows Espressif's board; the boards in hand are
    copies with the same pin layout (`docs/yd_esp32_s3.md`).
 3. **Tang Nano 20K** (U2) on headers: the sound engine.
 4. **Adafruit PCM510x I2S DAC module** (U5): analog audio out, on its
