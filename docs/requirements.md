@@ -216,7 +216,7 @@ base board does not use: about 250 mA by the reading.
   inserted.** The mechanics set its distance to the edge, not a
   figure. The DIN and RCA sockets and the modules are placed by eye to
   that end, and their positions carry no precision; a USB-C socket
-  sits on its maker's board-edge line (`circuit/fixed_positions.toml`).
+  sits on its maker's board-edge line.
 - **Related parts sit together.** Two large parts with many connections
   between them are neighbours. A part that is not at the board's edge
   sits in the cluster of the part at an edge that its block of the
@@ -229,9 +229,8 @@ base board does not use: about 250 mA by the reading.
   packed well around the large ones.
 - **A part at the board's edge stays at its edge and may sit anywhere
   along it,** where nothing below says otherwise. An order between two
-  parts is stated as a constraint in `circuit/fixed_positions.toml`
-  (one below, above, left of or right of the other); how far apart they
-  end up is not.
+  parts is stated as a constraint (one below, above, left of or right of
+  the other); how far apart they end up is not.
 - **The board has a section along each side.** The two MIDI sockets
   are at the top edge. Below them the ESP32 module lies across the
   board from the left edge; below it the two USB sockets are at the
@@ -262,9 +261,8 @@ base board does not use: about 250 mA by the reading.
   points, header pins, etc.) must be as far away from the antenna as
   possible". They give no distance for it; 15 mm is the clearance they
   recommend around the antenna inside a housing, taken here as the
-  least. `circuit/antennas.toml` states the nets and the distance,
-  `scripts/board_from_circuit.py` puts no part of those nets nearer,
-  and KiCad's DRC reports a pad, a track or a via of them that is
+  least. KiCad's DRC keeps the nets the rule names out of the antenna's
+  clearance area and reports a pad, a track or a via of them that is
   (`noaidi-fpga-synth.kicad_dru`).
 - **The two USB sockets sit at the left edge, below the ESP32 module,**
   at the end of the module its own USB ports are at and the far end

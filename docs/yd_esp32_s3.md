@@ -73,9 +73,8 @@ measurement of these boards.
 | USB-to-UART bridge | WCH CH343, USB `1a86:55d3`, product string "USB Single Serial" | Silicon Labs CP2102N, `10c4:ea60` |
 | Distance between the two pin rows | very close to 25 mm, measured by hand on 2026-11-27: 25.4 mm on the pins' 2.54 mm grid, and 25.40 mm in the designer's drawing | 22.86 mm |
 | Size | 57.15 mm × 27.94 mm; 63.39 mm long with the module's antenna, which reaches past the board's end; 53.34 mm from the first pin of a row to the last (the designer's drawing). The seller's manual (page 30) has 57 mm × 28 mm and 63.3 mm, and the module 18 mm wide | |
-| Native USB port | enumerates as Espressif's "USB JTAG/serial debug unit", `303a:1001`, with the `USB-OTG` solder pads open (seen 2026-11-19 on the board with MAC `44:bd:8d:6a:bc:34`, one cable, in the socket marked `USB`) | works as shipped, no jumper |
+| Native USB port | enumerates as Espressif's "USB JTAG/serial debug unit", `303a:1001`, with the `USB-OTG` solder pads open (seen 2026-11-19 on a board in hand, one cable, in the socket marked `USB`) | works as shipped, no jumper |
 | Factory program | an Arduino sketch (arduino-lib-builder, ESP-IDF v4.4.4, built 2023-04-20); its bootloader fails its own SHA-256 check and boots anyway | Espressif's |
-| MAC addresses | `44:bd:8d:6c:87:5c`, `44:bd:8d:6a:bc:34` | |
 
 The factory program has been replaced with the probe on both boards.
 
@@ -229,8 +228,8 @@ Three LEDs: red, green and blue. The seller's manual (page 32) names them
   the firmware keeps that controller off, so the socket is OTG's. With both
   sockets cabled, the CH343 is the higher of the two ACM numbers.
 - **USB device:** the socket marked `USB` is USB-OTG's, and the chip's
-  `USB_PHY_SEL` eFuse is burned to 1 on the board with MAC `44:bd:8d:6c:87:5c`
-  so the internal PHY belongs to that controller. Unburned, the ROM gives the
+  `USB_PHY_SEL` eFuse is burned to 1 on the boards in hand so the internal PHY
+  belongs to that controller. Unburned, the ROM gives the
   PHY to the USB-Serial/JTAG side and no firmware can put a USB device on that
   socket: measured with the full stack up, the OTG core in device mode with a
   valid session and out of soft disconnect, and the host never seeing a

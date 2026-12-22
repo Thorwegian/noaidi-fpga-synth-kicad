@@ -246,10 +246,9 @@ the licence. Scripts go in `scripts/`, documents in `docs/`.
 
 ## Build tools
 
-`kicad-cli` (KiCad 10), `pdftoppm` (poppler-utils), `blender` (4, with
-Cycles, for `scripts/render_enclosure.sh`) and
-`java` (25, for Freerouting, whose jar `scripts/route.sh` fetches into
-`build/tools/`) come from the system's packages, and so does the Python
+`kicad-cli` (KiCad 10), `pdftoppm` (poppler-utils) and
+`blender` (4, with Cycles, for `scripts/render_enclosure.sh`) come from
+the system's packages, and so does the Python
 with KiCad's `pcbnew` module and Pillow (python3-pil) that the scripts
 which read the board file run under. The other Python
 tools are listed in

@@ -10,9 +10,8 @@ vias their size, in millimetres, under the names KiCad's project file has
 for them. A net is put in a class where it is made (global_nets.py for the
 nets that cross sheets); a net in no class is in Default.
 
-The netlist names each net's class. board.py writes the classes themselves
-to net_classes.json beside it, and scripts/board_from_circuit.py puts both
-into the KiCad project, where the router and the DRC read them.
+The netlist names each net's class; board.py writes the classes themselves
+to net_classes.json beside it.
 """
 import json
 
