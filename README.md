@@ -2,6 +2,10 @@
 
 ![The board on a workbench, switched on and waiting for you with a hug of sound: the keyboard's cable is in, and a small light answers each note you play](docs/images/board-on-the-bench.jpg)
 
+![Three built Noaidi boards on a desk: the one on the left is switched on with its cables in, and two more lie beside it with their modules fitted](docs/images/three-boards.jpg)
+
+Three boards, built: one switched on, two waiting their turn.
+
 The KiCad project for the Noaidi synthesizer's circuit board, in
 progress. The gateware and firmware that run on it live in
 [Thorwegian/noaidi-fpga-synth](https://github.com/Thorwegian/noaidi-fpga-synth),
